@@ -14,7 +14,7 @@ import {
 import { useNavigate } from "react-router-dom";
 import ROUTES from "../navbar/routes";
 import video from "../assets/video.mp4";
-import "./Home.css";
+import "./home.css";
 import Footer from "../footer/footer";
 import SEO from "../seo/seo";
 

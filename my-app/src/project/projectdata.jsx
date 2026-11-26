@@ -1,4 +1,5 @@
 import URise from "../assets/urise.PNG";
+import Watch from "../assets/watch.PNG";
 import Movies from "../assets/movies.PNG";
 import Recipe from "../assets/recipeshaan.PNG";
 import Flovar from "../assets/flavoraura.PNG";
@@ -17,6 +18,14 @@ const ProjectData = [
     },
     { 
     id: 2,
+    image: Watch,
+    name: "ELDORADO WATCH",
+    Language: "React.js, Node.js, Express.js,MongoDB",
+    description: "ELDORADO WATCH offers a wide range of premium luxury watches designed for people who appreciate style, precision, and long-lasting quality.",
+    btn: "https://eldorado-watch-ivory.vercel.app/",
+  },
+    { 
+    id: 3,
     image: Movies,
     name: "ApnaMovies - Movie Exploration App",
     Language: "React.js, TMDB API",
@@ -24,7 +33,7 @@ const ProjectData = [
     btn: "https://apne-movies.vercel.app/",
   },
    { 
-    id: 3,
+    id: 4,
     image: Recipe, 
     name: "Recipe Sharing Web App",
     Language: "React.js, Node.js, MongoDB",
@@ -32,7 +41,7 @@ const ProjectData = [
     btn: "https://shaan-recipe.vercel.app/",
   },
   { 
-    id: 4,
+    id: 5,
     image: Flovar,
     name: "Flavor Aura Restaurant Website",
     Language: "React.js",
@@ -40,7 +49,7 @@ const ProjectData = [
     btn: "https://github.com/Shanelhai/flavor-aura",
   },
   {
-    id: 5,
+    id: 6,
     image: Aura,
     name: "Aura Fitness Club",
     Language: "React.js",
@@ -48,7 +57,7 @@ const ProjectData = [
     btn: "https://github.com/Shanelhai/GYM",
   },
   { 
-    id: 6,
+    id: 7,
     image: University,
     name: "University Portal",
     Language: "React.js & Express.js",

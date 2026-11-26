@@ -57,7 +57,7 @@ const Project = () => {
         <div className="project-stats">
 
           <div className="project-stat">
-            <strong>06</strong>
+            <strong>08</strong>
             <span>Projects</span>
           </div>
 

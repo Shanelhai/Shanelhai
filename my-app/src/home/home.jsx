@@ -161,7 +161,7 @@ const Home = () => {
 
             {/* Projects */}
             <div className="stat">
-              <h3>6+</h3>
+              <h3>8+</h3>
               <p>Projects</p>
             </div>
 
